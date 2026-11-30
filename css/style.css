@@ -86,8 +86,21 @@ footer {
     color: #F2D7D5;
 }
 
-.copyright {
+.footer-bottom {
     text-align: center;
     border-top: 1px solid #777;
     padding-top: 20px;
+}
+.footer-brand h2 {
+    color: #F2D7D5;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+}
+
+.footer-links h3 {
+    color: #F2D7D5;
+    margin-bottom: 5px;
 }
