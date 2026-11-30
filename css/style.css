@@ -10,14 +10,18 @@ body {
     color: #493B3B;
     line-height: 1.6;
 }
-
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 8%;
-    background-color: #FFFFFF;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    background-color: #DDECCF;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
 }
 
 .logo a {
@@ -27,11 +31,6 @@ header {
     font-weight: bold;
 }
 
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-}
 
 nav ul li a {
     text-decoration: none;
