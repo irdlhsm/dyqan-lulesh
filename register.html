@@ -52,14 +52,17 @@
             <div class="form-field">
                 <label for="register-password">Password</label>
                 <input
-                    type="password"
-                    id="register-password"
-                    autocomplete="new-password"
-                    minlength="8"
-                    aria-describedby="password-hint"
-                    required
-                >
-                <small id="password-hint">Use at least 8 characters.</small>
+    type="password"
+    id="register-password"
+    autocomplete="new-password"
+    minlength="8"
+    aria-describedby="password-hint"
+    required
+>
+<button type="button" onclick="togglePassword('register-password')">
+    Show / Hide Password
+</button>
+<small id="password-hint">Use at least 8 characters.</small>
             </div>
 
             <button class="btn" type="submit">Register</button>
