@@ -47,9 +47,13 @@
                     autocomplete="current-password"
                     required
                 >
-                <button type="button" onclick="togglePassword('login-password')">
-     Show / Hide Password
-        </button>
+            <button
+                  type="button"
+                  class="password-toggle"
+                  id="passwordToggleBtn"
+                  onclick="togglePassword('login-password', 'passwordToggleBtn')">
+                  Show Password
+            </button>
             </div>
 
             <button class="btn" type="submit">Log In</button>

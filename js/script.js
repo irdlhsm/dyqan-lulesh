@@ -1,10 +1,13 @@
-function togglePassword(id) {
+function togglePassword(id, buttonId) {
     const password = document.getElementById(id);
+    const button = document.getElementById(buttonId);
 
     if (password.type === "password") {
         password.type = "text";
+        button.textContent = "Hide Password";
     } else {
         password.type = "password";
+        button.textContent = "Show Password";
     }
 }
 
