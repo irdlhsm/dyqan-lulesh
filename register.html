@@ -60,8 +60,12 @@
     aria-describedby="password-hint"
     required
 >
-<button type="button" onclick="togglePassword('register-password')">
-    Show / Hide Password
+<button
+    type="button"
+    class="password-toggle"
+    id="passwordToggleBtn"
+  onclick="togglePassword('register-password', 'passwordToggleBtn')"
+    Show Password
 </button>
 <small id="password-hint">Use at least 8 characters.</small>
             </div>

@@ -105,28 +105,28 @@ footer {
 }
 
 
-/* ABOUT US PAGE */
+/* ONLY ABOUT US PAGE */
 
-main {
+.about-page {
     padding: 60px 8%;
     min-height: 60vh;
 }
 
-main h1 {
+.about-page h1 {
     color: #B76E79;
     font-size: 36px;
     text-align: center;
     margin-bottom: 20px;
 }
 
-main > p {
+.about-page > p {
     max-width: 750px;
     margin: 0 auto 40px;
     text-align: center;
     font-size: 18px;
 }
 
-main section {
+.about-page section {
     background-color: #F2D7D5;
     padding: 40px;
     border-radius: 15px;
@@ -135,56 +135,78 @@ main section {
     margin: 0 auto;
 }
 
-main section h2 {
-    color: #493B3B;
+.about-page section h2 {
     margin-bottom: 15px;
-    font-size: 26px;
 }
 
-main section p {
+.about-page section p {
     margin-bottom: 25px;
 }
 
-main section a {
+.about-page section a {
     display: inline-block;
     background-color: #B76E79;
     color: white;
     padding: 12px 25px;
     border-radius: 25px;
     text-decoration: none;
-    transition: 0.3s;
 }
 
-main section a:hover {
+.about-page section a:hover {
     background-color: #96535E;
 }
 
-@media (max-width: 768px) {
+#prevBtn,
+#nextBtn {
+    background-color: #B76E79;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
+#prevBtn:hover,
+#nextBtn:hover {
+    background-color: #96535E;
+}
 
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
+.password-toggle {
+    width: 100%;
+    background-color: #B76E79;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-    main {
-        padding: 40px 5%;
-    }
+.password-toggle:hover {
+    background-color: #96535E;
+}
 
-    main h1 {
-        font-size: 30px;
-    }
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
 
-    main section {
-        padding: 25px 15px;
-    }
+.slider-controls button {
+    background-color: #B76E79;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-    .footer-content {
-        flex-direction: column;
-    }
+.slider-controls button:hover {
+    background-color: #96535E;
 }
