@@ -103,3 +103,88 @@ footer {
     color: #F2D7D5;
     margin-bottom: 5px;
 }
+
+
+/* ABOUT US PAGE */
+
+main {
+    padding: 60px 8%;
+    min-height: 60vh;
+}
+
+main h1 {
+    color: #B76E79;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main > p {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+    font-size: 18px;
+}
+
+main section {
+    background-color: #F2D7D5;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+main section h2 {
+    color: #493B3B;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+main section p {
+    margin-bottom: 25px;
+}
+
+main section a {
+    display: inline-block;
+    background-color: #B76E79;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+main section a:hover {
+    background-color: #96535E;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 40px 5%;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+
+    main section {
+        padding: 25px 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
